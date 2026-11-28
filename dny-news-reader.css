@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #171717; font-family: Arial, sans-serif; }
+.reader { width: min(100% - 40px, 800px); margin: 36px auto 72px; overflow-wrap: anywhere; }
+.reader > nav, .reader article header p { color: #555; font-size: 14px; }
+.reader a { color: inherit; text-underline-offset: .18em; }
+.reader h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.14; letter-spacing: -.025em; margin: 28px 0 14px; }
+.reader article > header { padding-bottom: 18px; border-bottom: 1px solid #ccc; margin-bottom: 30px; }
+.story { font-size: 17px; line-height: 1.7; }
+.story img { display: block; max-width: 100%; height: auto; margin: 1em auto; }
+.story table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.story td, .story th { border: 1px solid #ccc; padding: 6px; }
+.reader footer { margin-top: 40px; border-top: 1px solid #ccc; padding-top: 20px; font-weight: bold; }
+:root { --dny-feature-gradient: #181818; }
+.dny-masthead form button, .dny-about-sub > a, .dny-policy-dropdown a { background: #222; color: white; }
+nav.dny-shared-navigation .dny-nav-favorites b { background: #fff; color: #111; }
+.dny-policy-menu { position: relative; }
+.dny-policy-menu a { color: inherit; text-decoration: none; }
+.dny-policy-dropdown { display: none; position: absolute; top: 100%; left: 0; min-width: 210px; z-index: 5; }
+.dny-policy-dropdown a { display: block; padding: 10px; }
+.dny-policy-menu:hover .dny-policy-dropdown, .dny-policy-menu:focus-within .dny-policy-dropdown { display: block; }
